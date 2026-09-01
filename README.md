@@ -44,63 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-- **[Asana](https://asana.com/)**  
-
-  Widely used work management platform for structured task and project tracking, goals alignment, timelines, and cross-functional collaboration.
-
-
-
-- **[Monday.com](https://monday.com/)**  
-
-  Visual work operating system with highly customizable boards, automations, dashboards, and templates popular across non-technical and business teams.
-
-
-
-- **[ClickUp](https://clickup.com/)**  
-
-  All-in-one productivity platform offering tasks, docs, goals, whiteboards, and multiple views with a generous free tier and strong flexibility.
-
-
-
-- **[Jira](https://www.atlassian.com/software/jira)**  
-
-  Industry-standard tool for software teams, excelling at issue tracking, agile/Scrum workflows, roadmaps, and deep integration with the Atlassian ecosystem.
-
-
-
-- **[Trello](https://trello.com/)**  
-
-  Simple, intuitive Kanban board tool ideal for visual task management, lightweight projects, and quick team adoption.
-
-
-
-- **[Wrike](https://www.wrike.com/)**  
-
-  Enterprise collaboration and project management platform with strong workflow automation, resource management, and reporting.
-
-
-
-- **[Teamwork](https://www.teamwork.com/)**  
-
-  Client and agency-focused project management solution with task tracking, time tracking, and collaboration features.
-
-
-
-- **[Smartsheet](https://www.smartsheet.com/)**  
-
-  Spreadsheet-inspired work management platform combining familiar grid views with Gantt, automation, and enterprise controls.
-
-
-
-- **[Basecamp](https://basecamp.com/)**  
-
-  Straightforward project and team communication tool emphasizing message boards, to-dos, schedules, and reduced notification noise.
-
-
-
-- **[ProofHub](https://www.proofhub.com/)**  
-
-  All-in-one project management and collaboration platform with tasks, boards, proofs, and team communication features.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Asana](https://asana.com/)** | Widely used work management platform for structured task and project tracking, goals alignment, timelines, and cross-functional collaboration. | Starts at $10.99/user/month billed annually ($13.49/user/month billed monthly) on Starter plan (min 2 seats) | **Free Personal Plan:** Up to 2 users, unlimited tasks & projects, 100MB/file storage limit, 100+ free integrations, List/Board/Calendar views |
+| **[Monday.com](https://monday.com/)** | Visual work operating system with highly customizable boards, automations, dashboards, and templates popular across non-technical and business teams. | Starts at $9/user/month billed annually ($12/user/month billed monthly) on Basic plan (min 3 seats) | **Free Plan:** Up to 2 seats, max 3 boards, 200 items cap, 500MB storage; 14-day free trial of Pro plan |
+| **[ClickUp](https://clickup.com/)** | All-in-one productivity platform offering tasks, docs, goals, whiteboards, and multiple views with a generous free tier and strong flexibility. | Starts at $7/user/month billed annually ($10/user/month billed monthly) on Unlimited plan | **Free Forever Plan:** Unlimited members & tasks, 100MB workspace storage, 100 automations/month, 2 integrations, limited dashboards |
+| **[Jira](https://www.atlassian.com/software/jira)** | Industry-standard tool for software teams, excelling at issue tracking, agile/Scrum workflows, roadmaps, and deep integration with the Atlassian ecosystem. | Starts at $9.05/user/month ($8.15/user/month billed annually) for 1–100 users on Standard plan | **Free Plan:** Up to 10 users, 2GB storage, 100 automation runs/month, unlimited boards & backlogs, community support |
+| **[Trello](https://trello.com/)** | Simple, intuitive Kanban board tool ideal for visual task management, lightweight projects, and quick team adoption. | Starts at $5/user/month billed annually ($6/user/month billed monthly) on Standard plan | **Free Plan:** Up to 10 boards per workspace, up to 10 collaborators, unlimited cards, 10MB/file attachment limit, 250 command runs/month |
+| **[Wrike](https://www.wrike.com/)** | Enterprise collaboration and project management platform with strong workflow automation, resource management, and reporting. | Starts at $10/user/month billed annually on Team plan (2–15 users) | **Free Plan:** Unlimited users, max 200 active tasks/subtasks, 2GB account storage, 1 shared space, basic table/board views |
+| **[Teamwork](https://www.teamwork.com/)** | Client and agency-focused project management solution with task tracking, time tracking, and collaboration features. | Starts at $9.99/user/month billed annually ($13.99/user/month billed monthly) on Deliver/Starter plan (min 3 seats) | **Free Forever Plan:** Up to 5 users, 5 projects, 100 automations, basic task boards, Gantt charts, time tracking; 30-day free trial on paid plans |
+| **[Smartsheet](https://www.smartsheet.com/)** | Spreadsheet-inspired work management platform combining familiar grid views with Gantt, automation, and enterprise controls. | Starts at $9/user/month billed annually ($12/user/month billed monthly) on Pro plan (up to 10 users) | **Free Plan:** Up to 1 user + 2 editors, max 2 sheets, 500MB storage; 30-day full-featured free trial with unlimited sheets/editors during trial |
+| **[Basecamp](https://basecamp.com/)** | Straightforward project and team communication tool emphasizing message boards, to-dos, schedules, and reduced notification noise. | $15/user/month (Basecamp Plus) or $299/month flat billed annually (Basecamp Pro Unlimited) | **Free Personal Plan:** Up to 5 users, 1 project, 1GB storage; 30-day free trial on paid plans (unlimited users/projects, full feature access) |
+| **[ProofHub](https://www.proofhub.com/)** | All-in-one project management and collaboration platform with tasks, boards, proofs, and team communication features. | $45/month flat billed annually ($50/month billed monthly) for unlimited users & 40 projects (Essential plan) | **14-Day Free Trial:** Full access to all features, unlimited users & projects, 100GB storage, no credit card required |
 
 
 
