@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="assets/banner.svg" alt="Awesome Project Management Banner" width="100%" />
 
@@ -73,55 +73,55 @@ Self-hosted and open-source project management systems guarantee complete data s
 
 The list below is sorted in descending order by GitHub star counts:
 
-- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
+- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub_Stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
   *The open-source, privacy-first Notion alternative.* Built with Flutter and Rust, AppFlowy brings together task management boards, structured relational databases, wikis, and local/self-hosted AI document collaboration.
 
-- **[AFFiNE](https://github.com/toeverything/AFFiNE)** [![GitHub stars](https://img.shields.io/github/stars/toeverything/AFFiNE?style=social&color=white)](https://github.com/toeverything/AFFiNE/stargazers)  
+- **[AFFiNE](https://github.com/toeverything/AFFiNE)** [![GitHub_Stars](https://img.shields.io/github/stars/toeverything/AFFiNE?style=social&color=white)](https://github.com/toeverything/AFFiNE/stargazers)  
   *Next-gen all-in-one knowledge base and work operating system.* Merges task management, multidimensional tables, and infinite whiteboard canvas into a single unified workspace with complete offline-first privacy.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   *The open-source Airtable alternative.* Connects directly to any relational database (PostgreSQL, MySQL, SQLite, SQL Server) and turns it into a collaborative no-code project management interface with Kanban, Grid, Gallery, and Form views.
 
-- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   *Open-source Jira, Linear, and ClickUp alternative.* Built for modern engineering teams, Plane offers agile cycles (sprints), modules, triage channels, analytics, Gantt timelines, and deep GitHub/GitLab synchronizations.
 
-- **[Focalboard](https://github.com/mattermost/focalboard)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/focalboard?style=social&color=white)](https://github.com/mattermost/focalboard/stargazers)  
+- **[Focalboard](https://github.com/mattermost/focalboard)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost/focalboard?style=social&color=white)](https://github.com/mattermost/focalboard/stargazers)  
   *Self-hosted open-source alternative to Trello, Notion, and Asana.* Maintained by the Mattermost community, Focalboard delivers Kanban boards, tables, calendars, and gallery views as a standalone app or native chat plugin.
 
-- **[Super Productivity](https://github.com/super-productivity/super-productivity)** [![GitHub stars](https://img.shields.io/github/stars/super-productivity/super-productivity?style=social&color=white)](https://github.com/super-productivity/super-productivity/stargazers)  
+- **[Super Productivity](https://github.com/super-productivity/super-productivity)** [![GitHub_Stars](https://img.shields.io/github/stars/super-productivity/super-productivity?style=social&color=white)](https://github.com/super-productivity/super-productivity/stargazers)  
   *Advanced personal and developer task manager.* Features built-in Timeboxing, Pomodoro timers, and bidirectional integrations with Jira, GitHub, GitLab, and OpenProject.
 
-- **[WeKan](https://github.com/wekan/wekan)** [![GitHub stars](https://img.shields.io/github/stars/wekan/wekan?style=social&color=white)](https://github.com/wekan/wekan/stargazers)  
+- **[WeKan](https://github.com/wekan/wekan)** [![GitHub_Stars](https://img.shields.io/github/stars/wekan/wekan?style=social&color=white)](https://github.com/wekan/wekan/stargazers)  
   *Collaborative open-source Kanban board.* An established FLOSS Trello replacement supporting swimlanes, custom card fields, multi-board organizations, automated card movements, and easy Docker/Kubernetes deployment.
 
-- **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
   *Enterprise-grade open-source project management suite.* Delivers classic waterfall Gantt charts, Agile Scrum/Kanban backlogs, work package breakdowns, cost/time tracking, bug tracking, and multi-project portfolio roadmaps.
 
-- **[Habitica](https://github.com/HabitRPG/habitica)** [![GitHub stars](https://img.shields.io/github/stars/HabitRPG/habitica?style=social&color=white)](https://github.com/HabitRPG/habitica/stargazers)  
+- **[Habitica](https://github.com/HabitRPG/habitica)** [![GitHub_Stars](https://img.shields.io/github/stars/HabitRPG/habitica?style=social&color=white)](https://github.com/HabitRPG/habitica/stargazers)  
   *Gamified task and habit management.* Treats project milestones, habits, and daily to-do lists as an RPG adventure where completing tasks unlocks armor, pets, quests, and party battles.
 
-- **[Planka](https://github.com/plankanban/planka)** [![GitHub stars](https://img.shields.io/github/stars/plankanban/planka?style=social&color=white)](https://github.com/plankanban/planka/stargazers)  
+- **[Planka](https://github.com/plankanban/planka)** [![GitHub_Stars](https://img.shields.io/github/stars/plankanban/planka?style=social&color=white)](https://github.com/plankanban/planka/stargazers)  
   *Real-time elegant Kanban board.* Built with React and Redux, Planka provides lightweight project mastering with customizable boards, member roles, markdown task details, attachments, and webhook notifications.
 
-- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   *Relational spreadsheet-database hybrid.* Combines the flexibility of spreadsheets with full database relations, granular access controls, custom formulas in Python, and interactive dashboards for team tracking.
 
-- **[Leantime](https://github.com/Leantime/leantime)** [![GitHub stars](https://img.shields.io/github/stars/Leantime/leantime?style=social&color=white)](https://github.com/Leantime/leantime/stargazers)  
+- **[Leantime](https://github.com/Leantime/leantime)** [![GitHub_Stars](https://img.shields.io/github/stars/Leantime/leantime?style=social&color=white)](https://github.com/Leantime/leantime/stargazers)  
   *Strategic, goals-focused project management system.* Designed specifically for cross-functional teams and neurodivergent creators (ADHD/dyslexia), connecting Lean Business Canvases and OKRs directly to execution boards.
 
-- **[Kanboard](https://github.com/kanboard/kanboard)** [![GitHub stars](https://img.shields.io/github/stars/kanboard/kanboard?style=social&color=white)](https://github.com/kanboard/kanboard/stargazers)  
+- **[Kanboard](https://github.com/kanboard/kanboard)** [![GitHub_Stars](https://img.shields.io/github/stars/kanboard/kanboard?style=social&color=white)](https://github.com/kanboard/kanboard/stargazers)  
   *Minimalist, low-overhead Kanban software.* Written in PHP/SQLite, Kanboard emphasizes clarity, WIP limits, automated subtask workflows, and extreme ease of self-hosting on minimal hardware.
 
-- **[Redmine](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
+- **[Redmine](https://github.com/redmine/redmine)** [![GitHub_Stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
   *Veteran, highly flexible issue tracking and PM system.* Powered by Ruby on Rails, featuring multi-project management, role-based security, interactive Gantt charts, wikis, forums, and hundreds of third-party plugins.
 
-- **[Vikunja](https://github.com/go-vikunja/vikunja)** [![GitHub stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers)  
+- **[Vikunja](https://github.com/go-vikunja/vikunja)** [![GitHub_Stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers)  
   *High-performance self-hosted task and to-do application.* Built with Go and Vue, supporting list views, Kanban boards, Gantt timelines, reminders, recurring tasks, and CalDAV synchronization.
 
-- **[Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+- **[Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
   *Open-source business management and project execution platform.* Integrates task boards, employee time tracking, client billing, expense management, and team productivity analytics.
 
-- **[Taiga](https://github.com/taigaio/taiga-front)** [![GitHub stars](https://img.shields.io/github/stars/taigaio/taiga-front?style=social&color=white)](https://github.com/taigaio/taiga-front/stargazers)  
+- **[Taiga](https://github.com/taigaio/taiga-front)** [![GitHub_Stars](https://img.shields.io/github/stars/taigaio/taiga-front?style=social&color=white)](https://github.com/taigaio/taiga-front/stargazers)  
   *Agile project management for cross-functional teams.* Delivers an award-winning interface for Scrum and Kanban methodologies with user stories, epics, sprint planning, and burndown metrics.
 
 ---
