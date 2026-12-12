@@ -133,6 +133,8 @@ The list below is sorted in descending order by GitHub star counts:
 - 🖥️ **ProjectLibre & GanttProject:** Classic desktop scheduling utilities providing critical-path calculation and Microsoft Project (.mpp) file compatibility.
 - ⚡ **Workflow & Automation Engines:** Pair open-source PM tools with automation systems like **n8n**, **Activepieces**, or **Temporal** for event-driven task automation.
 
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** [![GitHub_Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social&color=white)](https://github.com/Orkas-AI/Orkas/stargazers) — Open-source desktop workspace for coordinating AI specialists and preparing project status reports from connected sources. Workspace integrations require authorization.
+
 ---
 
 ## 💡 Choosing the Right Project Management Tool
